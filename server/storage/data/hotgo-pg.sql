@@ -1386,7 +1386,7 @@ INSERT INTO hg_addon_hgexample_table (
     created_at, updated_at, deleted_at
 ) VALUES
       (1, 0, 1, NULL, 1, '[1, 2]', '测试标题', '描述', '<p>这是内容............</p>',
-       'https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqamvhlq4w3ki6bl.webp',
+       'https://github.com/kumo-group/kadmin/blob/main/web/src/assets/images/cqdqamvhlq4w3ki6bl.webp',
        '["https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqap5l9brk2lkavu.jpg", "https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqaqua7fw8ukbbp5.jpg"]',
        'http://localhost:8000/attachment/2023-07-18/cu54ama4z54oejf5xx.mp3',
        '["https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqawg96ba4cuezvv.xlsx", "https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqaup19k9oznyixz.doc"]',
@@ -1406,7 +1406,7 @@ INSERT INTO hg_addon_hgexample_table (
        '15303830571', '[2, 1]', 3, 140214, '', 1, 1, 1,
        '2023-02-06 14:17:11', '2023-11-13 17:18:18', NULL),
       (3, 1, 2, 'tr_1 ', 0, '[1]', 'AAA', '', '',
-       'https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqamvhlq4w3ki6bl.webp',
+       'https://github.com/kumo-group/kadmin/blob/main/web/src/assets/images/cqdqamvhlq4w3ki6bl.webp',
        '["https://github.com/kumo-group/kadmin/blob/main/web/src/assets/images/cqdqborf529kf4cxbm.jpeg"]',
        '', '{}', '{}', 1.0, 10.00, 0,
        '2023-11-13', NULL, NULL,
@@ -1414,7 +1414,7 @@ INSERT INTO hg_addon_hgexample_table (
        '15303830571', '{}', 0, 0, '', 1, 1, 1,
        '2023-11-13 17:34:42', '2023-11-13 17:55:26', NULL),
       (4, 1, 2, 'tr_1 ', 0, '[1]', 'BBB', '', '',
-       'https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqamvhlq4w3ki6bl.webp',
+       'https://github.com/kumo-group/kadmin/blob/main/web/src/assets/images/cqdqamvhlq4w3ki6bl.webp',
        '["https://github.com/kumo-group/kadmin/blob/main/web/src/assets/images/cqdqborf529kf4cxbm.jpeg"]',
        '', '{}', '{}', 2.5, 10.00, 0,
        '2023-11-13', NULL, NULL,
@@ -1422,7 +1422,7 @@ INSERT INTO hg_addon_hgexample_table (
        '15303830561', '{}', 0, 0, '', 1, 1, 1,
        '2023-11-13 17:43:58', '2023-11-13 17:43:58', NULL),
       (5, 3, 3, 'tr_1 tr_3', 0, '[1]', 'A1', '', '',
-       'https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqamvhlq4w3ki6bl.webp',
+       'https://github.com/kumo-group/kadmin/blob/main/web/src/assets/images/cqdqamvhlq4w3ki6bl.webp',
        '["https://github.com/kumo-group/kadmin/blob/main/web/src/assets/images/cqdqborf529kf4cxbm.jpeg"]',
        '', '{}', '{}', 1.0, 10.00, 0,
        '2023-11-13', NULL, NULL,
@@ -3199,7 +3199,7 @@ INSERT INTO hg_sys_gen_codes (id, gen_type, gen_template, var_name, options, db_
 --
 
 INSERT INTO hg_sys_gen_curd_demo (id, category_id, title, description, content, image, attachfile, city_id, switch, sort, status, created_by, updated_by, deleted_by, created_at, updated_at, deleted_at) VALUES
-    (1, 1, '测试标题', '这是一个CRUD生成演示，关联测试分类', '<h2><strong>不知道写点啥！</strong></h2><p><br></p><iframe class="ql-video" frameborder="0" allowfullscreen="true" src="https://media.w3.org/2010/05/sintel/trailer.mp4"></iframe><p><br></p><p><img src="https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdq9iuv0phsg8patk.png"></p>', 'https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqamvhlq4w3ki6bl.webp', '["http://localhost:8000/attachment/2024-07-25/d2yh86z5wxgoyuuyv7.png","http://localhost:8000/attachment/2024-07-25/d2yh88mewqkovxgk0l.png"]', 120102, 1, 10, 1, 1, 1, NULL, '2022-12-15 19:30:14', '2024-07-25 16:28:31', NULL);
+    (1, 1, '测试标题', '这是一个CRUD生成演示，关联测试分类', '<h2><strong>不知道写点啥！</strong></h2><p><br></p><iframe class="ql-video" frameborder="0" allowfullscreen="true" src="https://media.w3.org/2010/05/sintel/trailer.mp4"></iframe><p><br></p><p><img src="https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdq9iuv0phsg8patk.png"></p>', 'https://github.com/kumo-group/kadmin/blob/main/web/src/assets/images/cqdqamvhlq4w3ki6bl.webp', '["http://localhost:8000/attachment/2024-07-25/d2yh86z5wxgoyuuyv7.png","http://localhost:8000/attachment/2024-07-25/d2yh88mewqkovxgk0l.png"]', 120102, 1, 10, 1, 1, 1, NULL, '2022-12-15 19:30:14', '2024-07-25 16:28:31', NULL);
 
 -- --------------------------------------------------------
 
