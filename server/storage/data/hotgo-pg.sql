@@ -1396,7 +1396,7 @@ INSERT INTO hg_addon_hgexample_table (
        '15303830571', '[3, 2, 1]', 1, 140406, '备注！', 1, 1, 1,
        '2022-12-15 19:30:14', '2023-07-18 20:05:45', NULL),
       (2, 0, 1, NULL, 0, '[1]', '测试2', '描述', '<h2><strong>不知道写点啥！</strong></h2><p><br></p><p></p>',
-       'https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqbmxmtaq06gbnqa.jpeg',
+       'https://github.com/kumo-group/kadmin/blob/main/web/src/assets/images/cqdqbmxmtaq06gbnqa.jpeg',
        '["https://github.com/kumo-group/kadmin/blob/main/web/src/assets/images/cqdqborf529kf4cxbm.jpeg"]',
        'https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqawg96ba4cuezvv.xlsx',
        '["https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqaup19k9oznyixz.doc"]',
