@@ -1,15 +1,15 @@
 // Package admin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package admin
 
 import (
 	"context"
-	"hotgo/api/admin/notice"
-	"hotgo/internal/consts"
-	"hotgo/internal/service"
+	"kadmin/api/admin/notice"
+	"kadmin/internal/consts"
+	"kadmin/internal/service"
 )
 
 var (

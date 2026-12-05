@@ -1,8 +1,8 @@
 // Package views
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package views
 
 import (
@@ -11,9 +11,9 @@ import (
 	"regexp"
 	"strings"
 
-	"hotgo/internal/consts"
-	"hotgo/internal/library/hggen/internal/cmd/gendao"
-	"hotgo/internal/model/input/sysin"
+	"kadmin/internal/consts"
+	"kadmin/internal/library/hggen/internal/cmd/gendao"
+	"kadmin/internal/model/input/sysin"
 
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/frame/g"

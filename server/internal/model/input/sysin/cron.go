@@ -1,14 +1,14 @@
 // Package sysin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package sysin
 
 import (
-	"hotgo/internal/library/cron"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/form"
+	"kadmin/internal/library/cron"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/form"
 )
 
 // CronMaxSortInp 最大排序

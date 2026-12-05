@@ -1,16 +1,16 @@
 // Package admin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package admin
 
 import (
 	"context"
-	"hotgo/api/admin/cash"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/model/input/adminin"
-	"hotgo/internal/service"
+	"kadmin/api/admin/cash"
+	"kadmin/internal/library/contexts"
+	"kadmin/internal/model/input/adminin"
+	"kadmin/internal/service"
 )
 
 var (

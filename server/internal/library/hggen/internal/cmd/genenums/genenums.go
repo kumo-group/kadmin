@@ -16,8 +16,8 @@ import (
 	"github.com/gogf/gf/v2/text/gstr"
 	"github.com/gogf/gf/v2/util/gtag"
 
-	"hotgo/internal/library/hggen/internal/consts"
-	"hotgo/internal/library/hggen/internal/utility/mlog"
+	"kadmin/internal/library/hggen/internal/consts"
+	"kadmin/internal/library/hggen/internal/utility/mlog"
 )
 
 type (

@@ -1,13 +1,14 @@
 // Package config
-// @Link  https://github.com/bufanyun/hotgo
+// @Link  https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License  https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package config
 
 import (
+	"kadmin/addons/hgexample/model/input/sysin"
+
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/addons/hgexample/model/input/sysin"
 )
 
 // GetReq 获取指定分组的配置

@@ -1,17 +1,18 @@
 // Package cmd
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package cmd
 
 import (
 	"context"
+	_ "kadmin/internal/crons"
+	"kadmin/internal/global"
+	"kadmin/internal/library/cron"
+	"kadmin/internal/service"
+
 	"github.com/gogf/gf/v2/os/gcmd"
-	_ "hotgo/internal/crons"
-	"hotgo/internal/global"
-	"hotgo/internal/library/cron"
-	"hotgo/internal/service"
 )
 
 var (

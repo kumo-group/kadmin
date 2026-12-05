@@ -1,8 +1,8 @@
 // Package hgorm
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package hgorm
 
 // dao.
@@ -11,8 +11,8 @@ import (
 	"fmt"
 	"strings"
 
-	"hotgo/utility/convert"
-	"hotgo/utility/db"
+	"kadmin/utility/convert"
+	"kadmin/utility/db"
 
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/errors/gerror"

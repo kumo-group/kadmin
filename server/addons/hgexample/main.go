@@ -1,22 +1,23 @@
 // Package hgexample
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package hgexample
 
 import (
 	"context"
+	_ "kadmin/addons/hgexample/crons"
+	"kadmin/addons/hgexample/global"
+	_ "kadmin/addons/hgexample/logic"
+	_ "kadmin/addons/hgexample/queues"
+	"kadmin/addons/hgexample/router"
+	"kadmin/internal/library/addons"
+	"kadmin/internal/service"
+	"sync"
+
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/os/gctx"
-	_ "hotgo/addons/hgexample/crons"
-	"hotgo/addons/hgexample/global"
-	_ "hotgo/addons/hgexample/logic"
-	_ "hotgo/addons/hgexample/queues"
-	"hotgo/addons/hgexample/router"
-	"hotgo/internal/library/addons"
-	"hotgo/internal/service"
-	"sync"
 )
 
 type module struct {

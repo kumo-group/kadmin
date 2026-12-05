@@ -2,7 +2,7 @@
 -- 如需再次执行请先手动删除生成的菜单权限和SQL文件：/Users/mengshuai/Desktop/gosrc/hotgo_dev/server/storage/data/generate/addons/tenant_order_menu.sql
 -- Version: 2.13.1
 -- Date: 2024-04-13 23:37:27
--- Link https://github.com/bufanyun/hotgo
+-- Link https://github.com/kumo-group/kadmin
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 SET AUTOCOMMIT = 0;

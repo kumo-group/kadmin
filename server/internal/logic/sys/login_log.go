@@ -1,13 +1,28 @@
 // Package sys
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package sys
 
 import (
 	"context"
 	"fmt"
+	"kadmin/internal/consts"
+	"kadmin/internal/dao"
+	"kadmin/internal/library/hgorm/handler"
+	"kadmin/internal/library/hgorm/hook"
+	"kadmin/internal/library/location"
+	"kadmin/internal/library/queue"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/adminin"
+	"kadmin/internal/model/input/form"
+	"kadmin/internal/model/input/sysin"
+	"kadmin/internal/service"
+	"kadmin/utility/convert"
+	"kadmin/utility/excel"
+	"kadmin/utility/useragent"
+
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/encoding/gjson"
 	"github.com/gogf/gf/v2/errors/gerror"
@@ -16,20 +31,6 @@ import (
 	"github.com/gogf/gf/v2/os/gctx"
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/util/gconv"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/hgorm/handler"
-	"hotgo/internal/library/hgorm/hook"
-	"hotgo/internal/library/location"
-	"hotgo/internal/library/queue"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/adminin"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
-	"hotgo/utility/convert"
-	"hotgo/utility/excel"
-	"hotgo/utility/useragent"
 )
 
 type sSysLoginLog struct{}

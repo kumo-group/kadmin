@@ -1,20 +1,21 @@
 // Package adminin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package adminin
 
 import (
 	"context"
+	"kadmin/internal/consts"
+	"kadmin/internal/library/dict"
+	"kadmin/internal/library/hgorm/hook"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/form"
+	"kadmin/internal/model/input/payin"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/os/gtime"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/dict"
-	"hotgo/internal/library/hgorm/hook"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/payin"
 )
 
 // OrderAcceptRefundInp 受理申请退款

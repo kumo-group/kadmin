@@ -1,29 +1,29 @@
 // Package sys
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package sys
 
 import (
 	"context"
 	"fmt"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/global"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/library/dict"
-	"hotgo/internal/library/hgorm"
-	"hotgo/internal/library/hgorm/handler"
-	"hotgo/internal/library/hgorm/hook"
-	"hotgo/internal/library/location"
-	"hotgo/internal/library/queue"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
-	"hotgo/utility/excel"
-	"hotgo/utility/simple"
-	"hotgo/utility/validate"
+	"kadmin/internal/consts"
+	"kadmin/internal/dao"
+	"kadmin/internal/global"
+	"kadmin/internal/library/contexts"
+	"kadmin/internal/library/dict"
+	"kadmin/internal/library/hgorm"
+	"kadmin/internal/library/hgorm/handler"
+	"kadmin/internal/library/hgorm/hook"
+	"kadmin/internal/library/location"
+	"kadmin/internal/library/queue"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/sysin"
+	"kadmin/internal/service"
+	"kadmin/utility/excel"
+	"kadmin/utility/simple"
+	"kadmin/utility/validate"
 
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/encoding/gjson"

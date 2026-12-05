@@ -1,21 +1,21 @@
 // Package sys
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package sys
 
 import (
 	"context"
 	"fmt"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/hggen"
-	"hotgo/internal/model"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
-	"hotgo/utility/validate"
+	"kadmin/internal/consts"
+	"kadmin/internal/dao"
+	"kadmin/internal/library/hggen"
+	"kadmin/internal/model"
+	"kadmin/internal/model/input/form"
+	"kadmin/internal/model/input/sysin"
+	"kadmin/internal/service"
+	"kadmin/utility/validate"
 
 	"github.com/gogf/gf/v2/encoding/gjson"
 	"github.com/gogf/gf/v2/errors/gerror"

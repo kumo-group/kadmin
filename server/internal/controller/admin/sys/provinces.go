@@ -1,15 +1,15 @@
 // Package sys
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package sys
 
 import (
 	"context"
-	"hotgo/api/admin/provinces"
-	"hotgo/internal/library/location"
-	"hotgo/internal/service"
+	"kadmin/api/admin/provinces"
+	"kadmin/internal/library/location"
+	"kadmin/internal/service"
 )
 
 var (

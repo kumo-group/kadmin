@@ -5,7 +5,7 @@
 package member
 
 import (
-	"hotgo/api/api/member"
+	"kadmin/api/api/member"
 )
 
 type ControllerV1 struct{}

@@ -1,26 +1,26 @@
 // Package sys
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package sys
 
 import (
 	"context"
 	"fmt"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/library/ems"
-	"hotgo/internal/library/location"
-	"hotgo/internal/model"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
-	"hotgo/utility/charset"
-	"hotgo/utility/simple"
-	"hotgo/utility/useragent"
-	"hotgo/utility/validate"
+	"kadmin/internal/consts"
+	"kadmin/internal/dao"
+	"kadmin/internal/library/contexts"
+	"kadmin/internal/library/ems"
+	"kadmin/internal/library/location"
+	"kadmin/internal/model"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/sysin"
+	"kadmin/internal/service"
+	"kadmin/utility/charset"
+	"kadmin/utility/simple"
+	"kadmin/utility/useragent"
+	"kadmin/utility/validate"
 	"time"
 
 	"github.com/gogf/gf/v2/errors/gerror"
@@ -259,7 +259,7 @@ func (s *sSysEmsLog) newView(ctx context.Context, in *sysin.SendEmsInp, config *
 		"name":      basic.Name,                                        // 网站名称
 		"logo":      basic.Logo,                                        // 网站logo
 		"domain":    basic.Domain,                                      // 网站域名
-		"github":    "https://github.com/bufanyun/hotgo",               // github
+		"github":    "https://github.com/kumo-group/kadmin",            // github
 		"os":        useragent.GetOs(request.Header.Get("User-Agent")), // 发送者操作系统
 		"ip":        gstr.HideStr(ip, 30, `*`),                         // 发送者IP
 		"cityLabel": cityLabel,                                         // IP归属地

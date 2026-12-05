@@ -1,12 +1,13 @@
 // Package wechat
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2025 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package wechat
 
 import (
 	"context"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	officialOauth "github.com/silenceper/wechat/v2/officialaccount/oauth"
 )

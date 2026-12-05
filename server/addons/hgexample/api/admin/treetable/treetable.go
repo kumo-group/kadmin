@@ -1,14 +1,15 @@
 // Package treetable
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package treetable
 
 import (
+	"kadmin/addons/hgexample/model/input/sysin"
+	"kadmin/internal/model/input/form"
+
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/addons/hgexample/model/input/sysin"
-	"hotgo/internal/model/input/form"
 )
 
 // ListReq 查询列表

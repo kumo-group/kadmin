@@ -1,17 +1,17 @@
 // Package sys
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package sys
 
 import (
 	"context"
-	"hotgo/api/admin/config"
-	"hotgo/internal/consts"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
+	"kadmin/api/admin/config"
+	"kadmin/internal/consts"
+	"kadmin/internal/model/input/form"
+	"kadmin/internal/model/input/sysin"
+	"kadmin/internal/service"
 )
 
 var (

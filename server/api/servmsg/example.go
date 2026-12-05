@@ -1,13 +1,13 @@
 // Package servmsg
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package servmsg
 
 import (
-	"hotgo/internal/library/network/tcp"
-	"hotgo/internal/model/input/servmsgin"
+	"kadmin/internal/library/network/tcp"
+	"kadmin/internal/model/input/servmsgin"
 )
 
 // 一些例子.

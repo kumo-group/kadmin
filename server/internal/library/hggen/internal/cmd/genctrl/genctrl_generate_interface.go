@@ -17,9 +17,9 @@ import (
 	"github.com/gogf/gf/v2/text/gstr"
 	"github.com/gogf/gf/v2/util/gconv"
 
-	"hotgo/internal/library/hggen/internal/consts"
-	"hotgo/internal/library/hggen/internal/utility/mlog"
-	"hotgo/internal/library/hggen/internal/utility/utils"
+	"kadmin/internal/library/hggen/internal/consts"
+	"kadmin/internal/library/hggen/internal/utility/mlog"
+	"kadmin/internal/library/hggen/internal/utility/utils"
 )
 
 type apiInterfaceGenerator struct{}

@@ -3,11 +3,11 @@ package pay
 import (
 	"context"
 
-	v1 "hotgo/api/api/pay/v1"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/response"
-	"hotgo/internal/model/input/payin"
-	"hotgo/internal/service"
+	v1 "kadmin/api/api/pay/v1"
+	"kadmin/internal/consts"
+	"kadmin/internal/library/response"
+	"kadmin/internal/model/input/payin"
+	"kadmin/internal/service"
 
 	"github.com/gogf/gf/v2/frame/g"
 )

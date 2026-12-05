@@ -1,18 +1,18 @@
 // Package common
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2025 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package common
 
 import (
 	"context"
 	"errors"
-	"hotgo/internal/library/storager"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
-	"hotgo/utility/file"
-	"hotgo/utility/format"
+	"kadmin/internal/library/storager"
+	"kadmin/internal/model/input/sysin"
+	"kadmin/internal/service"
+	"kadmin/utility/file"
+	"kadmin/utility/format"
 	"net/http"
 
 	"github.com/gogf/gf/v2/errors/gerror"

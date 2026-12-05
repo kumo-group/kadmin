@@ -1,16 +1,17 @@
 // Package pay
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 // @AutoGenerate Version 2.5.3
 // @AutoGenerate Date 2023-04-15 15:59:58
 package pay
 
 import (
+	"kadmin/internal/model/input/form"
+	"kadmin/internal/model/input/payin"
+
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/payin"
 )
 
 // RefundListReq 查询交易退款列表

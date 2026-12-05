@@ -1,28 +1,28 @@
 // Package hggen
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package hggen
 
 import (
-	_ "hotgo/internal/library/hggen/internal/cmd/gendao"
-	"hotgo/internal/library/hggen/internal/utility/utils"
+	_ "kadmin/internal/library/hggen/internal/cmd/gendao"
+	"kadmin/internal/library/hggen/internal/utility/utils"
 	_ "unsafe"
 
 	"github.com/gogf/gf/v2/os/gfile"
 
 	"context"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/addons"
-	"hotgo/internal/library/hggen/internal/cmd"
-	"hotgo/internal/library/hggen/internal/cmd/gendao"
-	"hotgo/internal/library/hggen/internal/cmd/genservice"
-	"hotgo/internal/library/hggen/views"
-	"hotgo/internal/model"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
+	"kadmin/internal/consts"
+	"kadmin/internal/library/addons"
+	"kadmin/internal/library/hggen/internal/cmd"
+	"kadmin/internal/library/hggen/internal/cmd/gendao"
+	"kadmin/internal/library/hggen/internal/cmd/genservice"
+	"kadmin/internal/library/hggen/views"
+	"kadmin/internal/model"
+	"kadmin/internal/model/input/form"
+	"kadmin/internal/model/input/sysin"
+	"kadmin/internal/service"
 	"sort"
 
 	"github.com/gogf/gf/v2/errors/gerror"
@@ -30,7 +30,7 @@ import (
 	"github.com/gogf/gf/v2/util/gconv"
 )
 
-//go:linkname doGenDaoForArray hotgo/internal/library/hggen/internal/cmd/gendao.doGenDaoForArray
+//go:linkname doGenDaoForArray kadmin/internal/library/hggen/internal/cmd/gendao.doGenDaoForArray
 func doGenDaoForArray(ctx context.Context, index int, in gendao.CGenDaoInput)
 
 // Dao 生成数据库实体

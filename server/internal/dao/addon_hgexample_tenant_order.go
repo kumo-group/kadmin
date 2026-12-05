@@ -5,7 +5,7 @@
 package dao
 
 import (
-	"hotgo/internal/dao/internal"
+	"kadmin/internal/dao/internal"
 )
 
 // addonHgexampleTenantOrderDao is the data access object for the table hg_addon_hgexample_tenant_order.

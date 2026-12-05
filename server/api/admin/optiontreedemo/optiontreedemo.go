@@ -1,15 +1,15 @@
 // Package optiontreedemo
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2025 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 // @AutoGenerate Version 2.17.8
 package optiontreedemo
 
 import (
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/utility/tree"
+	"kadmin/internal/model/input/form"
+	"kadmin/internal/model/input/sysin"
+	"kadmin/utility/tree"
 
 	"github.com/gogf/gf/v2/frame/g"
 )

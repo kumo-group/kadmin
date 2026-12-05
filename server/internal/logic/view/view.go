@@ -1,24 +1,25 @@
 // Package view
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package view
 
 import (
 	"context"
+	"kadmin/internal/library/addons"
+	"kadmin/internal/library/contexts"
+	"kadmin/internal/model"
+	"kadmin/internal/service"
+	"kadmin/utility/charset"
+	"kadmin/utility/simple"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gfile"
 	"github.com/gogf/gf/v2/os/gres"
 	"github.com/gogf/gf/v2/text/gstr"
 	"github.com/gogf/gf/v2/util/gconv"
-	"hotgo/internal/library/addons"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/model"
-	"hotgo/internal/service"
-	"hotgo/utility/charset"
-	"hotgo/utility/simple"
 )
 
 type sView struct{}

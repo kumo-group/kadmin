@@ -1,14 +1,15 @@
 // Package common
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package common
 
 import (
+	"kadmin/internal/model"
+	"kadmin/internal/model/input/adminin"
+
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/model"
-	"hotgo/internal/model/input/adminin"
 )
 
 // LoginLogoutReq 注销登录

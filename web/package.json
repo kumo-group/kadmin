@@ -5,7 +5,7 @@
   "author": {
     "name": "MengShuai",
     "email": "133814250@qq.com",
-    "url": "https://github.com/bufanyun/hotgo"
+    "url": "https://github.com/kumo-group/kadmin"
   },
   "private": true,
   "scripts": {
@@ -158,13 +158,13 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bufanyun/hotgo.git"
+    "url": "git+https://github.com/kumo-group/kadmin.git"
   },
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/bufanyun/hotgo/issues"
+    "url": "https://github.com/kumo-group/kadmin/issues"
   },
-  "homepage": "https://github.com/bufanyun/hotgo",
+  "homepage": "https://github.com/kumo-group/kadmin",
   "engines": {
     "node": ">=16"
   }

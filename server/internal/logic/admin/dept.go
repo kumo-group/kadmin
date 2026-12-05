@@ -1,27 +1,28 @@
 // Package admin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package admin
 
 import (
 	"context"
+	"kadmin/internal/consts"
+	"kadmin/internal/dao"
+	"kadmin/internal/library/contexts"
+	"kadmin/internal/library/hgorm"
+	"kadmin/internal/library/hgorm/handler"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/adminin"
+	"kadmin/internal/model/input/form"
+	"kadmin/internal/service"
+	"kadmin/utility/convert"
+	"kadmin/utility/tree"
+	"kadmin/utility/validate"
+
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/library/hgorm"
-	"hotgo/internal/library/hgorm/handler"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/adminin"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/service"
-	"hotgo/utility/convert"
-	"hotgo/utility/tree"
-	"hotgo/utility/validate"
 )
 
 type sAdminDept struct{}

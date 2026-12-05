@@ -1,16 +1,17 @@
 // Package tcpserver
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package tcpserver
 
 import (
 	"context"
+	"kadmin/api/servmsg"
+	"kadmin/internal/consts"
+	"kadmin/internal/library/cron"
+
 	"github.com/gogf/gf/v2/errors/gerror"
-	"hotgo/api/servmsg"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/cron"
 )
 
 // CronDelete 删除任务

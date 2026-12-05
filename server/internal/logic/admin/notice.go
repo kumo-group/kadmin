@@ -1,24 +1,24 @@
 // Package admin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package admin
 
 import (
 	"context"
 	"fmt"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/library/hgorm/handler"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/adminin"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/service"
-	"hotgo/internal/websocket"
-	"hotgo/utility/simple"
-	"hotgo/utility/validate"
+	"kadmin/internal/consts"
+	"kadmin/internal/dao"
+	"kadmin/internal/library/contexts"
+	"kadmin/internal/library/hgorm/handler"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/adminin"
+	"kadmin/internal/model/input/form"
+	"kadmin/internal/service"
+	"kadmin/internal/websocket"
+	"kadmin/utility/simple"
+	"kadmin/utility/validate"
 
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/encoding/gjson"

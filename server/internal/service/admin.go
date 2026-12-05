@@ -7,14 +7,14 @@ package service
 
 import (
 	"context"
-	"hotgo/api/admin/role"
-	"hotgo/internal/library/hgorm/handler"
-	"hotgo/internal/model"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/adminin"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/model/input/payin"
-	"hotgo/utility/tree"
+	"kadmin/api/admin/role"
+	"kadmin/internal/library/hgorm/handler"
+	"kadmin/internal/model"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/adminin"
+	"kadmin/internal/model/input/form"
+	"kadmin/internal/model/input/payin"
+	"kadmin/utility/tree"
 
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/database/gredis"

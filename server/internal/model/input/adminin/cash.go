@@ -1,14 +1,14 @@
 // Package adminin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package adminin
 
 import (
-	"hotgo/internal/library/hgorm/hook"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/form"
+	"kadmin/internal/library/hgorm/hook"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/form"
 )
 
 // CashViewInp 获取信息

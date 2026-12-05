@@ -1,15 +1,16 @@
 // Package handler
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package handler
 
 import (
+	"kadmin/internal/library/contexts"
+	"kadmin/utility/convert"
+
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/internal/library/contexts"
-	"hotgo/utility/convert"
 )
 
 // FilterTenant 过滤多租户数据权限

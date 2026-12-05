@@ -33,7 +33,7 @@ main.exe~
 *.log
 *.zip
 .idea
-!hotgo/
+!kadmin/
 *.lock
 /bin/package.sh
 internal/packed/packed.go

@@ -1,15 +1,15 @@
 // Package location
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package location
 
 import (
 	"context"
 	"fmt"
-	"hotgo/utility/validate"
 	"io"
+	"kadmin/utility/validate"
 	"net"
 	"net/http"
 	"strings"

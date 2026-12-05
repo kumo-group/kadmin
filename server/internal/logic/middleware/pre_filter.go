@@ -1,18 +1,19 @@
 // Package middleware
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package middleware
 
 import (
+	"kadmin/internal/global"
+	"kadmin/internal/library/response"
+	"kadmin/utility/validate"
+	"reflect"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/util/gconv"
-	"hotgo/internal/global"
-	"hotgo/internal/library/response"
-	"hotgo/utility/validate"
-	"reflect"
 )
 
 // PreFilter 请求输入预处理

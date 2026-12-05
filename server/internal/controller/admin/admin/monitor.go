@@ -1,25 +1,26 @@
 // Package admin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package admin
 
 import (
 	"context"
+	"kadmin/api/admin/monitor"
+	"kadmin/internal/consts"
+	"kadmin/internal/dao"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/form"
+	"kadmin/internal/service"
+	"kadmin/internal/websocket"
+	"kadmin/utility/simple"
+	"kadmin/utility/useragent"
+	"sort"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/api/admin/monitor"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/form"
-	"hotgo/internal/service"
-	"hotgo/internal/websocket"
-	"hotgo/utility/simple"
-	"hotgo/utility/useragent"
-	"sort"
 )
 
 // Monitor 监控

@@ -1,14 +1,14 @@
 // Package file
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package file
 
 import (
 	"bytes"
-	"hotgo/utility/format"
 	"io"
+	"kadmin/utility/format"
 	"mime/multipart"
 	"os"
 	"path/filepath"

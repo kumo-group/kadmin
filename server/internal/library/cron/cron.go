@@ -1,14 +1,23 @@
 // Package cron
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package cron
 
 import (
 	"bufio"
 	"context"
 	"fmt"
+	"kadmin/internal/consts"
+	"kadmin/internal/dao"
+	"kadmin/internal/library/hgrds/lock"
+	"kadmin/internal/model/entity"
+	"kadmin/utility/simple"
+	"os"
+	"strings"
+	"sync"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gcron"
@@ -16,14 +25,6 @@ import (
 	"github.com/gogf/gf/v2/os/gfile"
 	"github.com/gogf/gf/v2/os/glog"
 	"github.com/gogf/gf/v2/os/gtime"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/hgrds/lock"
-	"hotgo/internal/model/entity"
-	"hotgo/utility/simple"
-	"os"
-	"strings"
-	"sync"
 )
 
 var crons = &cronManager{

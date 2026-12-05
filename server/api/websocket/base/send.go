@@ -1,13 +1,14 @@
 // Package base
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package base
 
 import (
+	"kadmin/internal/model/input/websocketin"
+
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/model/input/websocketin"
 )
 
 // SendToTagReq 发送标签消息

@@ -7,9 +7,9 @@ package service
 
 import (
 	"context"
-	"hotgo/addons/hgexample/model"
-	"hotgo/addons/hgexample/model/input/sysin"
-	"hotgo/internal/library/hgorm/handler"
+	"kadmin/addons/hgexample/model"
+	"kadmin/addons/hgexample/model/input/sysin"
+	"kadmin/internal/library/hgorm/handler"
 
 	"github.com/gogf/gf/v2/database/gdb"
 )

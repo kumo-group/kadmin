@@ -1,21 +1,22 @@
 // Package router
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package router
 
 import (
 	"context"
+	"kadmin/internal/consts"
+	"kadmin/internal/controller/admin/admin"
+	"kadmin/internal/controller/admin/common"
+	"kadmin/internal/controller/admin/pay"
+	"kadmin/internal/controller/admin/sys"
+	"kadmin/internal/router/genrouter"
+	"kadmin/internal/service"
+	"kadmin/utility/simple"
+
 	"github.com/gogf/gf/v2/net/ghttp"
-	"hotgo/internal/consts"
-	"hotgo/internal/controller/admin/admin"
-	"hotgo/internal/controller/admin/common"
-	"hotgo/internal/controller/admin/pay"
-	"hotgo/internal/controller/admin/sys"
-	"hotgo/internal/router/genrouter"
-	"hotgo/internal/service"
-	"hotgo/utility/simple"
 )
 
 func Admin(ctx context.Context, group *ghttp.RouterGroup) {

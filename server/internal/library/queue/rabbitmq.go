@@ -5,8 +5,8 @@ package queue
 import (
 	"context"
 	"fmt"
-	"hotgo/internal/consts"
-	"hotgo/utility/simple"
+	"kadmin/internal/consts"
+	"kadmin/utility/simple"
 	"sync"
 	"time"
 

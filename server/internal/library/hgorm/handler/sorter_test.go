@@ -1,18 +1,19 @@
 // Package handler
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package handler_test
 
 import (
+	"kadmin/internal/dao"
+	"kadmin/internal/library/hgorm"
+	"kadmin/internal/library/hgorm/handler"
+	"kadmin/internal/model/input/form"
+	"testing"
+
 	_ "github.com/gogf/gf/contrib/drivers/mysql/v2"
 	"github.com/gogf/gf/v2/os/gctx"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/hgorm"
-	"hotgo/internal/library/hgorm/handler"
-	"hotgo/internal/model/input/form"
-	"testing"
 )
 
 type SorterInput struct {

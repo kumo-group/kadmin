@@ -1,7 +1,7 @@
 package db
 
 import (
-	"hotgo/internal/consts"
+	"kadmin/internal/consts"
 	"strings"
 	"unicode"
 

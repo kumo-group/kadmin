@@ -5,7 +5,7 @@
 package dao
 
 import (
-	"hotgo/internal/dao/internal"
+	"kadmin/internal/dao/internal"
 )
 
 // adminNoticeReadDao is the data access object for the table hg_admin_notice_read.

@@ -1,14 +1,14 @@
 // Package form
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package form
 
 // Sorter 排序器，兼容naiveUI
 type Sorter struct {
-	ColumnKey string `json:"columnKey"  dc:"排序字段"`
-	Order interface{} `json:"order"      dc:"排序方式 descend|ascend|false"`
+	ColumnKey string      `json:"columnKey"  dc:"排序字段"`
+	Order     interface{} `json:"order"      dc:"排序方式 descend|ascend|false"`
 }
 
 type Sorters struct {

@@ -1,17 +1,18 @@
 // Package cache
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package cache
 
 import (
 	"context"
+	"kadmin/internal/library/cache/file"
+	"kadmin/internal/library/cache/pgsql"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gcache"
 	"github.com/gogf/gf/v2/os/gfile"
-	"hotgo/internal/library/cache/file"
-	"hotgo/internal/library/cache/pgsql"
 )
 
 // cache 缓存驱动

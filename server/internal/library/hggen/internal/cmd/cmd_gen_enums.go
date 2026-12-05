@@ -7,7 +7,7 @@
 package cmd
 
 import (
-	"hotgo/internal/library/hggen/internal/cmd/genenums"
+	"kadmin/internal/library/hggen/internal/cmd/genenums"
 )
 
 type (

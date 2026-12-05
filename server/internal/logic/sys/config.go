@@ -1,26 +1,26 @@
 // Package sys
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package sys
 
 import (
 	"context"
 	"fmt"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/global"
-	"hotgo/internal/library/payment"
-	"hotgo/internal/library/sms"
-	"hotgo/internal/library/storager"
-	"hotgo/internal/library/token"
-	"hotgo/internal/library/wechat"
-	"hotgo/internal/model"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
-	"hotgo/utility/simple"
+	"kadmin/internal/consts"
+	"kadmin/internal/dao"
+	"kadmin/internal/global"
+	"kadmin/internal/library/payment"
+	"kadmin/internal/library/sms"
+	"kadmin/internal/library/storager"
+	"kadmin/internal/library/token"
+	"kadmin/internal/library/wechat"
+	"kadmin/internal/model"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/sysin"
+	"kadmin/internal/service"
+	"kadmin/utility/simple"
 
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/database/gredis"

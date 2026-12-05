@@ -8,8 +8,9 @@ import (
 	"syscall"
 	"time"
 
+	"kadmin/internal/library/storager"
+
 	"github.com/gogf/gf/v2/errors/gerror"
-	"hotgo/internal/library/storager"
 )
 
 const defaultImageSizeMB int64 = 10

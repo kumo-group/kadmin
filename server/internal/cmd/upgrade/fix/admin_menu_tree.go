@@ -1,17 +1,18 @@
 // Package fix
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package fix
 
 import (
 	"context"
+	"kadmin/internal/dao"
+	"kadmin/internal/library/hgorm"
+	"kadmin/internal/model/entity"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gtime"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/hgorm"
-	"hotgo/internal/model/entity"
 )
 
 // UpdateAdminMenuTree 更新菜单关系树

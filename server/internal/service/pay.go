@@ -7,8 +7,8 @@ package service
 
 import (
 	"context"
-	"hotgo/internal/library/hgorm/handler"
-	"hotgo/internal/model/input/payin"
+	"kadmin/internal/library/hgorm/handler"
+	"kadmin/internal/model/input/payin"
 
 	"github.com/gogf/gf/v2/database/gdb"
 )

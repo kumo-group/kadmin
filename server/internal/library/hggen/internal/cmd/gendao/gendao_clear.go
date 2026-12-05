@@ -10,7 +10,7 @@ import (
 	"github.com/gogf/gf/v2/os/gfile"
 	"github.com/gogf/gf/v2/text/gstr"
 
-	"hotgo/internal/library/hggen/internal/utility/mlog"
+	"kadmin/internal/library/hggen/internal/utility/mlog"
 )
 
 func doClear(items *CGenDaoInternalGenItems) {

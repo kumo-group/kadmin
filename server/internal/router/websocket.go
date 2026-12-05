@@ -1,20 +1,21 @@
 // Package router
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package router
 
 import (
 	"context"
+	"kadmin/internal/consts"
+	controller "kadmin/internal/controller/websocket"
+	"kadmin/internal/controller/websocket/handler/admin"
+	"kadmin/internal/controller/websocket/handler/common"
+	"kadmin/internal/service"
+	"kadmin/internal/websocket"
+	"kadmin/utility/simple"
+
 	"github.com/gogf/gf/v2/net/ghttp"
-	"hotgo/internal/consts"
-	controller "hotgo/internal/controller/websocket"
-	"hotgo/internal/controller/websocket/handler/admin"
-	"hotgo/internal/controller/websocket/handler/common"
-	"hotgo/internal/service"
-	"hotgo/internal/websocket"
-	"hotgo/utility/simple"
 )
 
 // WebSocket ws路由配置

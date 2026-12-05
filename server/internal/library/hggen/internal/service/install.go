@@ -20,8 +20,8 @@ import (
 	"github.com/gogf/gf/v2/text/gstr"
 	"github.com/gogf/gf/v2/util/gconv"
 
-	"hotgo/internal/library/hggen/internal/utility/allyes"
-	"hotgo/internal/library/hggen/internal/utility/mlog"
+	"kadmin/internal/library/hggen/internal/utility/allyes"
+	"kadmin/internal/library/hggen/internal/utility/mlog"
 )
 
 var (

@@ -1,22 +1,22 @@
 // Package storager
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package storager
 
 import (
 	"context"
 	"fmt"
-	"hotgo/internal/consts"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/cache"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/model/entity"
-	"hotgo/utility/convert"
-	"hotgo/utility/format"
-	"hotgo/utility/url"
-	"hotgo/utility/validate"
+	"kadmin/internal/consts"
+	"kadmin/internal/dao"
+	"kadmin/internal/library/cache"
+	"kadmin/internal/library/contexts"
+	"kadmin/internal/model/entity"
+	"kadmin/utility/convert"
+	"kadmin/utility/format"
+	"kadmin/utility/url"
+	"kadmin/utility/validate"
 	"regexp"
 	"strconv"
 	"strings"

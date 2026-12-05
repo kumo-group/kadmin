@@ -1,19 +1,20 @@
 // Package adminin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package adminin
 
 import (
 	"context"
+	"kadmin/internal/consts"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/form"
+	"kadmin/utility/tree"
+	"kadmin/utility/validate"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/os/gtime"
-	"hotgo/internal/consts"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/form"
-	"hotgo/utility/tree"
-	"hotgo/utility/validate"
 )
 
 // DeptMaxSortInp 最大排序

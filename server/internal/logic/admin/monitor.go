@@ -1,24 +1,25 @@
 // Package admin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package admin
 
 import (
 	"context"
+	"kadmin/internal/library/location"
+	"kadmin/internal/model"
+	"kadmin/internal/service"
+	"kadmin/utility/format"
+	"kadmin/utility/simple"
+	"runtime"
+	"sync"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gcron"
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/shirou/gopsutil/v3/load"
 	"github.com/shirou/gopsutil/v3/net"
-	"hotgo/internal/library/location"
-	"hotgo/internal/model"
-	"hotgo/internal/service"
-	"hotgo/utility/format"
-	"hotgo/utility/simple"
-	"runtime"
-	"sync"
 )
 
 type sAdminMonitor struct {

@@ -1,21 +1,21 @@
 // Package @{.name}
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2024 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package @{.name}
 
 import (
 	"context"
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/os/gctx"
-	_ "hotgo/addons/@{.name}/crons"
-	"hotgo/addons/@{.name}/global"
-	_ "hotgo/addons/@{.name}/logic"
-	_ "hotgo/addons/@{.name}/queues"
-	"hotgo/addons/@{.name}/router"
-	"hotgo/internal/library/addons"
-	"hotgo/internal/service"
+	_ "kadmin/addons/@{.name}/crons"
+	"kadmin/addons/@{.name}/global"
+	_ "kadmin/addons/@{.name}/logic"
+	_ "kadmin/addons/@{.name}/queues"
+	"kadmin/addons/@{.name}/router"
+	"kadmin/internal/library/addons"
+	"kadmin/internal/service"
 	"sync"
 )
 

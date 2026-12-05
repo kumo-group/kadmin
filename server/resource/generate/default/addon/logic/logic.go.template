@@ -5,5 +5,5 @@
 package logic
 
 import (
-	_ "hotgo/addons/@{.name}/logic/sys"
+	_ "kadmin/addons/@{.name}/logic/sys"
 )

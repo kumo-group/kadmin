@@ -2,7 +2,7 @@
 -- 如需再次执行请先手动删除生成的菜单权限和SQL文件：C:\Users\Administrator\Desktop\gosrc\hotgo_dev\server\storage\data\generate\option_tree_demo_menu.sql
 -- Version: 2.13.1
 -- Date: 2024-04-09 17:22:28
--- Link https://github.com/bufanyun/hotgo
+-- Link https://github.com/kumo-group/kadmin
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 SET AUTOCOMMIT = 0;

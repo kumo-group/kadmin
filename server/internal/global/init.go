@@ -1,13 +1,24 @@
 // Package global
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package global
 
 import (
 	"context"
 	"fmt"
+	"kadmin/internal/consts"
+	"kadmin/internal/library/cache"
+	"kadmin/internal/library/queue"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/service"
+	"kadmin/utility/charset"
+	"kadmin/utility/simple"
+	"kadmin/utility/validate"
+	"runtime"
+	"strings"
+
 	"github.com/gogf/gf/contrib/trace/jaeger/v2"
 	"github.com/gogf/gf/v2"
 	"github.com/gogf/gf/v2/container/gvar"
@@ -19,16 +30,6 @@ import (
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/text/gstr"
 	"github.com/gogf/gf/v2/util/gmode"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/cache"
-	"hotgo/internal/library/queue"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/service"
-	"hotgo/utility/charset"
-	"hotgo/utility/simple"
-	"hotgo/utility/validate"
-	"runtime"
-	"strings"
 )
 
 func Init(ctx context.Context) {

@@ -1,12 +1,12 @@
 // Package websocketin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package websocketin
 
 import (
-	"hotgo/internal/websocket"
+	"kadmin/internal/websocket"
 )
 
 // SendToTagInp 发送标签消息

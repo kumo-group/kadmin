@@ -5,7 +5,7 @@
 package dao
 
 import (
-	"hotgo/internal/dao/internal"
+	"kadmin/internal/dao/internal"
 )
 
 // sysGenTreeDemoDao is the data access object for the table hg_sys_gen_tree_demo.

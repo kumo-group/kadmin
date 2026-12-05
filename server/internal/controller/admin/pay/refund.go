@@ -1,16 +1,16 @@
 // Package pay
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 // @AutoGenerate Version 2.5.3
 // @AutoGenerate Date 2023-04-15 15:59:58
 package pay
 
 import (
 	"context"
-	"hotgo/api/admin/pay"
-	"hotgo/internal/service"
+	"kadmin/api/admin/pay"
+	"kadmin/internal/service"
 )
 
 var (

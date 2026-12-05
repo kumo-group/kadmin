@@ -1,23 +1,24 @@
 // Package sys
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package sys
 
 import (
 	"context"
+	"kadmin/internal/dao"
+	"kadmin/internal/library/contexts"
+	"kadmin/internal/library/dict"
+	"kadmin/internal/library/hgorm/handler"
+	"kadmin/internal/library/storager"
+	"kadmin/internal/model"
+	"kadmin/internal/model/input/sysin"
+	"kadmin/internal/service"
+	"kadmin/utility/format"
+
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/errors/gerror"
-	"hotgo/internal/dao"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/library/dict"
-	"hotgo/internal/library/hgorm/handler"
-	"hotgo/internal/library/storager"
-	"hotgo/internal/model"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/internal/service"
-	"hotgo/utility/format"
 )
 
 type sSysAttachment struct{}

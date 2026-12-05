@@ -1,12 +1,23 @@
 // Package admin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package admin
 
 import (
 	"fmt"
+	"kadmin/internal/consts"
+	"kadmin/internal/model"
+	"kadmin/internal/service"
+	"kadmin/internal/websocket"
+	"kadmin/utility/file"
+	"kadmin/utility/format"
+	"kadmin/utility/simple"
+	"os"
+	"runtime"
+	"time"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/util/gconv"
@@ -15,16 +26,6 @@ import (
 	"github.com/shirou/gopsutil/v3/host"
 	"github.com/shirou/gopsutil/v3/mem"
 	"github.com/shirou/gopsutil/v3/process"
-	"hotgo/internal/consts"
-	"hotgo/internal/model"
-	"hotgo/internal/service"
-	"hotgo/internal/websocket"
-	"hotgo/utility/file"
-	"hotgo/utility/format"
-	"hotgo/utility/simple"
-	"os"
-	"runtime"
-	"time"
 )
 
 var (

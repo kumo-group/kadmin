@@ -7,7 +7,7 @@ package service
 
 import (
 	"context"
-	"hotgo/internal/model"
+	"kadmin/internal/model"
 )
 
 type (

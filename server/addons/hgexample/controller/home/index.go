@@ -1,17 +1,18 @@
 // Package home
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package home
 
 import (
 	"context"
+	"kadmin/addons/hgexample/api/home/index"
+	"kadmin/addons/hgexample/service"
+	"kadmin/internal/model"
+	isc "kadmin/internal/service"
+
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/addons/hgexample/api/home/index"
-	"hotgo/addons/hgexample/service"
-	"hotgo/internal/model"
-	isc "hotgo/internal/service"
 )
 
 // Index 基础

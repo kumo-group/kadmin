@@ -1,15 +1,16 @@
 // Package payin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package payin
 
 import (
+	"kadmin/internal/model/entity"
+
 	"github.com/go-pay/gopay/wechat/v3"
 	"github.com/gogf/gf/v2/os/gtime"
 	officialJs "github.com/silenceper/wechat/v2/officialaccount/js"
-	"hotgo/internal/model/entity"
 )
 
 // 和功能库[payment]包的通用输入/输出

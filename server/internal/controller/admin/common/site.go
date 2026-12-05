@@ -1,19 +1,20 @@
 // Package common
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package common
 
 import (
 	"context"
+	"kadmin/api/admin/common"
+	"kadmin/internal/consts"
+	"kadmin/internal/library/captcha"
+	"kadmin/internal/library/token"
+	"kadmin/internal/service"
+	"kadmin/utility/validate"
+
 	"github.com/gogf/gf/v2/i18n/gi18n"
-	"hotgo/api/admin/common"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/captcha"
-	"hotgo/internal/library/token"
-	"hotgo/internal/service"
-	"hotgo/utility/validate"
 
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
@@ -93,7 +94,7 @@ func (c *cSite) LoginConfig(ctx context.Context, _ *common.SiteLoginConfigReq) (
 	res.LoginConfig = login
 	res.I18nSwitch = g.Cfg().MustGet(ctx, "system.i18n.switch", true).Bool()
 	res.DefaultLanguage = g.Cfg().MustGet(ctx, "system.i18n.defaultLanguage", consts.SysDefaultLanguage).String()
-	res.ProjectName = gi18n.T(ctx, "HotGo管理系统")
+	res.ProjectName = gi18n.T(ctx, "Kumo管理系统")
 	return
 }
 

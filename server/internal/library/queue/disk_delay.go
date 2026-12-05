@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	"hotgo/internal/library/queue/disk"
+	"kadmin/internal/library/queue/disk"
 )
 
 type delayFile struct {

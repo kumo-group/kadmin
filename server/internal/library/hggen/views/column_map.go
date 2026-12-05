@@ -1,14 +1,15 @@
 // Package views
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package views
 
 import (
+	"kadmin/internal/model/input/sysin"
+	"kadmin/utility/validate"
+
 	"github.com/gogf/gf/v2/text/gstr"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/utility/validate"
 )
 
 // 字段映射关系

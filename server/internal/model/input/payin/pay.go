@@ -1,15 +1,16 @@
 // Package payin
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package payin
 
 import (
 	"context"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/form"
+
 	"github.com/gogf/gf/v2/encoding/gjson"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/form"
 
 	"github.com/gogf/gf/v2/os/gtime"
 )

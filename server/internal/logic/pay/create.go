@@ -1,8 +1,8 @@
 // Package pay
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package pay
 
 // 订单创建
@@ -10,15 +10,15 @@ package pay
 import (
 	"context"
 	"fmt"
-	v1 "hotgo/api/api/pay/v1"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/library/location"
-	"hotgo/internal/library/payment"
-	"hotgo/internal/model/entity"
-	"hotgo/internal/model/input/payin"
-	"hotgo/internal/service"
-	"hotgo/utility/validate"
+	v1 "kadmin/api/api/pay/v1"
+	"kadmin/internal/consts"
+	"kadmin/internal/library/contexts"
+	"kadmin/internal/library/location"
+	"kadmin/internal/library/payment"
+	"kadmin/internal/model/entity"
+	"kadmin/internal/model/input/payin"
+	"kadmin/internal/service"
+	"kadmin/utility/validate"
 
 	"github.com/gogf/gf/v2/encoding/gjson"
 	"github.com/gogf/gf/v2/errors/gerror"

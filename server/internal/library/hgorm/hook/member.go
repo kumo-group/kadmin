@@ -1,14 +1,14 @@
 // Package hook
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package hook
 
 import (
 	"context"
-	"hotgo/internal/dao"
-	"hotgo/utility/convert"
+	"kadmin/internal/dao"
+	"kadmin/utility/convert"
 
 	"github.com/gogf/gf/v2/container/gvar"
 	"github.com/gogf/gf/v2/database/gdb"

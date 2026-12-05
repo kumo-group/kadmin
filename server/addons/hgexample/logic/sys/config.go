@@ -1,18 +1,19 @@
 // Package sys
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package sys
 
 import (
 	"context"
+	"kadmin/addons/hgexample/global"
+	"kadmin/addons/hgexample/model"
+	"kadmin/addons/hgexample/model/input/sysin"
+	"kadmin/addons/hgexample/service"
+	isc "kadmin/internal/service"
+
 	"github.com/gogf/gf/v2/util/gconv"
-	"hotgo/addons/hgexample/global"
-	"hotgo/addons/hgexample/model"
-	"hotgo/addons/hgexample/model/input/sysin"
-	"hotgo/addons/hgexample/service"
-	isc "hotgo/internal/service"
 )
 
 type sSysConfig struct{}

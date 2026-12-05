@@ -23,7 +23,7 @@
         <n-descriptions-item label="文档地址">
           <div class="flex items-center">
             <a
-              href="https://github.com/bufanyun/hotgo/tree/v2.0/docs/guide-zh-CN"
+              href="https://github.com/kumo-group/kadmin/tree/v2.0/docs/guide-zh-CN"
               class="py-2"
               target="_blank"
               >查看文档地址</a
@@ -37,7 +37,7 @@
         </n-descriptions-item>
         <n-descriptions-item label="Github">
           <div class="flex items-center">
-            <a href="https://github.com/bufanyun/hotgo" class="py-2" target="_blank"
+            <a href="https://github.com/kumo-group/kadmin" class="py-2" target="_blank"
               >查看Github地址</a
             >
           </div>

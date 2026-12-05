@@ -21,7 +21,7 @@
 		<a href="https://vitejs.dev/" target="_blank">
 		    <img src="https://img.shields.io/badge/vite-%3E6.4.4-yellow" alt="vite">
 		</a>
-		<a href="https://github.com/bufanyun/hotgo/blob/v2.0/LICENSE" target="_blank">
+		<a href="https://github.com/kumo-group/kadmin/blob/v2.0/LICENSE" target="_blank">
 		    <img src="https://img.shields.io/badge/license-MIT-success" alt="license">
 		</a>
 	</p>
@@ -137,7 +137,7 @@
 
 - 本项目包含的第三方源码和二进制文件之版权信息另行标注。
 
-- 版权所有Copyright © 2020 by Ms (https://github.com/bufanyun/hotgo)
+- 版权所有Copyright © 2020 by Ms (https://github.com/kumo-group/kadmin)
 
 - All rights reserved。
 

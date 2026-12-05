@@ -7,9 +7,9 @@ package service
 
 import (
 	"context"
-	"hotgo/api/servmsg"
-	"hotgo/internal/library/network/tcp"
-	"hotgo/internal/model/input/servmsgin"
+	"kadmin/api/servmsg"
+	"kadmin/internal/library/network/tcp"
+	"kadmin/internal/model/input/servmsgin"
 )
 
 type (

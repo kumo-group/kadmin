@@ -1,19 +1,20 @@
 // Package global
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package global
 
 import (
 	"context"
 	"fmt"
+	"kadmin/internal/consts"
+	"kadmin/internal/library/hgrds/lock"
+	"kadmin/internal/library/hgrds/pubsub"
+	"kadmin/internal/service"
+	"kadmin/utility/simple"
+
 	"github.com/gogf/gf/v2/frame/g"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/hgrds/lock"
-	"hotgo/internal/library/hgrds/pubsub"
-	"hotgo/internal/service"
-	"hotgo/utility/simple"
 )
 
 // SubscribeClusterSync 订阅集群同步，可以用来集中同步数据、状态等

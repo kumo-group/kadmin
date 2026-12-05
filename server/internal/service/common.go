@@ -7,8 +7,8 @@ package service
 
 import (
 	"context"
-	"hotgo/internal/model/input/commonin"
-	"hotgo/internal/model/input/sysin"
+	"kadmin/internal/model/input/commonin"
+	"kadmin/internal/model/input/sysin"
 
 	"github.com/gogf/gf/v2/net/ghttp"
 )

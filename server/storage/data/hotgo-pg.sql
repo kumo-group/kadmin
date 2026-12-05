@@ -1745,7 +1745,7 @@ INSERT INTO hg_admin_menu (
        2, 1, 'https://hotgo.facms.cn/swagger', 2, 2, 2, 1000,
        '', 1, '2024-04-16 12:44:58', '2022-09-18 21:34:09'),
 
-      (2100, 2120, 2, 'tr_2120 ', '使用文档', 'https://github.com/bufanyun/hotgo/tree/v2.0/docs/guide-zh-CN', '/hotgo', '', 1, '',
+      (2100, 2120, 2, 'tr_2120 ', '使用文档', 'https://github.com/kumo-group/kadmin/tree/v2.0/docs/guide-zh-CN', '/hotgo', '', 1, '',
        '', '', 'LAYOUT', 0, '',
        2, 2, '', 2, 2, 2, 1100,
        '', 1, '2024-04-16 12:45:11', '2022-09-18 21:35:17'),

@@ -5,13 +5,13 @@
 package logic
 
 import (
-	_ "hotgo/internal/logic/admin"
-	_ "hotgo/internal/logic/common"
-	_ "hotgo/internal/logic/hook"
-	_ "hotgo/internal/logic/middleware"
-	_ "hotgo/internal/logic/pay"
-	_ "hotgo/internal/logic/sys"
-	_ "hotgo/internal/logic/tcpclient"
-	_ "hotgo/internal/logic/tcpserver"
-	_ "hotgo/internal/logic/view"
+	_ "kadmin/internal/logic/admin"
+	_ "kadmin/internal/logic/common"
+	_ "kadmin/internal/logic/hook"
+	_ "kadmin/internal/logic/middleware"
+	_ "kadmin/internal/logic/pay"
+	_ "kadmin/internal/logic/sys"
+	_ "kadmin/internal/logic/tcpclient"
+	_ "kadmin/internal/logic/tcpserver"
+	_ "kadmin/internal/logic/view"
 )

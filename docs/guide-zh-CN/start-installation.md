@@ -20,7 +20,7 @@
 一、克隆项目
 
 ```
-git clone https://github.com/bufanyun/hotgo.git && cd hotgo
+git clone https://github.com/kumo-group/kadmin.git && cd kadmin
 ```
 
 二、配置你的站点信息

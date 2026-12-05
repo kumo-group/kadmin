@@ -1,13 +1,24 @@
 // Package common
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package common
 
 import (
 	"context"
 	"fmt"
+	"kadmin/api/admin/common"
+	"kadmin/internal/consts"
+	"kadmin/internal/library/cache"
+	"kadmin/internal/library/contexts"
+	"kadmin/internal/library/response"
+	"kadmin/internal/library/token"
+	"kadmin/internal/library/wechat"
+	"kadmin/internal/model/input/commonin"
+	"kadmin/internal/service"
+	"time"
+
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/net/ghttp"
@@ -15,16 +26,6 @@ import (
 	"github.com/gogf/gf/v2/os/gctx"
 	"github.com/gogf/gf/v2/os/gtime"
 	"github.com/gogf/gf/v2/util/gmeta"
-	"hotgo/api/admin/common"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/cache"
-	"hotgo/internal/library/contexts"
-	"hotgo/internal/library/response"
-	"hotgo/internal/library/token"
-	"hotgo/internal/library/wechat"
-	"hotgo/internal/model/input/commonin"
-	"hotgo/internal/service"
-	"time"
 )
 
 type sCommonWechat struct {

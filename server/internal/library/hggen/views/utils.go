@@ -1,20 +1,20 @@
 // Package views
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package views
 
 import (
 	"context"
 	"fmt"
-	"hotgo/internal/consts"
-	"hotgo/internal/library/hggen/views/gohtml"
-	"hotgo/internal/model"
-	"hotgo/internal/model/input/sysin"
-	"hotgo/utility/convert"
-	"hotgo/utility/simple"
-	"hotgo/utility/validate"
+	"kadmin/internal/consts"
+	"kadmin/internal/library/hggen/views/gohtml"
+	"kadmin/internal/model"
+	"kadmin/internal/model/input/sysin"
+	"kadmin/utility/convert"
+	"kadmin/utility/simple"
+	"kadmin/utility/validate"
 	"os"
 	"regexp"
 	"strings"

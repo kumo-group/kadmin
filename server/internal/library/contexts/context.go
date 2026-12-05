@@ -1,16 +1,17 @@
 // Package contexts
-// @Link  https://github.com/bufanyun/hotgo
+// @Link https://github.com/kumo-group/kadmin
 // @Copyright  Copyright (c) 2023 HotGo CLI
 // @Author  Ms <133814250@qq.com>
-// @License  https://github.com/bufanyun/hotgo/blob/master/LICENSE
+// @License https://github.com/kumo-group/kadmin/blob/master/LICENSE
 package contexts
 
 import (
 	"context"
+	"kadmin/internal/consts"
+	"kadmin/internal/model"
+
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/net/ghttp"
-	"hotgo/internal/consts"
-	"hotgo/internal/model"
 )
 
 // Init 初始化上下文对象指针到上下文对象中，以便后续的请求流程中可以修改

@@ -7,7 +7,7 @@ package pay
 import (
 	"context"
 
-	"hotgo/api/api/pay/v1"
+	"kadmin/api/api/pay/v1"
 )
 
 type IPayV1 interface {
