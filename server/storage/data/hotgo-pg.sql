@@ -1387,7 +1387,7 @@ INSERT INTO hg_addon_hgexample_table (
 ) VALUES
       (1, 0, 1, NULL, 1, '[1, 2]', '测试标题', '描述', '<p>这是内容............</p>',
        'https://github.com/kumo-group/kadmin/blob/main/web/src/assets/images/cqdqamvhlq4w3ki6bl.webp',
-       '["https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqap5l9brk2lkavu.jpg", "https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqaqua7fw8ukbbp5.jpg"]',
+       '["https://github.com/kumo-group/kadmin/blob/main/web/src/assets/images/cqdqap5l9brk2lkavu.jpg", "https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqaqua7fw8ukbbp5.jpg"]',
        'http://localhost:8000/attachment/2023-07-18/cu54ama4z54oejf5xx.mp3',
        '["https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqawg96ba4cuezvv.xlsx", "https://gmycos.facms.cn/hotgo/attachment/2023-02-09/cqdqaup19k9oznyixz.doc"]',
        '{"key": "qwe", "value": "123"}', 3.0, 88.00, 10,
