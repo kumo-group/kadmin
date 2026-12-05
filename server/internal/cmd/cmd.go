@@ -7,6 +7,7 @@ package cmd
 
 import (
 	"context"
+	"kadmin/internal/bootstrap"
 	"kadmin/utility/simple"
 
 	"github.com/gogf/gf/v2/frame/g"
@@ -55,6 +56,12 @@ var (
 		Brief:       "start all server",
 		Description: "this is the command entry for starting all server",
 		Func: func(ctx context.Context, parser *gcmd.Parser) (err error) {
+			// Bootstrap模式下仅启动初始化所需的HTTP服务，不启动依赖业务数据库的Queue、Cron等业务服务
+			if bootstrap.IsBootstrapMode() {
+				g.Log().Warning(ctx, "system is not initialized, bootstrap mode: only http server started.")
+				return Http.Func(ctx, parser)
+			}
+
 			g.Log().Debug(ctx, "starting all server")
 
 			// 需要启动的服务

@@ -7,13 +7,13 @@ package cmd
 
 import (
 	"context"
+	"kadmin/internal/bootstrap"
 	"kadmin/internal/library/addons"
 	"kadmin/internal/library/casbin"
 	"kadmin/internal/library/hggen"
 	"kadmin/internal/router"
 	"kadmin/internal/service"
 	"kadmin/internal/websocket"
-
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/os/gcmd"
@@ -26,6 +26,10 @@ var (
 		Usage: "http",
 		Brief: "HTTP服务，也可以称为主服务，包含http、websocket、tcpserver多个可对外服务",
 		Func: func(ctx context.Context, parser *gcmd.Parser) (err error) {
+			// Bootstrap模式：仅启动初始化所需的最小HTTP服务
+			if bootstrap.IsBootstrapMode() {
+				return bootstrapHTTP(ctx, parser)
+			}
 			// 初始化http服务
 			s := g.Server()
 
@@ -105,3 +109,37 @@ var (
 		},
 	}
 )
+
+// bootstrapHTTP Bootstrap 模式下的最小HTTP服务
+// 仅注册不依赖业务数据库的基础中间件和静态资源服务，供前端初始化向导访问
+func bootstrapHTTP(ctx context.Context, parser *gcmd.Parser) (err error) {
+	s := g.Server()
+
+	// 注册基础中间件（均不依赖业务数据库）
+	s.BindMiddleware("/*any", []ghttp.HandlerFunc{
+		service.Middleware().Ctx,             // 初始化请求上下文
+		service.Middleware().CORS,            // 跨域中间件
+		service.Middleware().PreFilter,       // 请求输入预处理
+		service.Middleware().ResponseHandler, // HTTP响应预处理
+	}...)
+
+	// 注册初始化路由（不依赖后台登录鉴权）
+	s.Group("/", func(group *ghttp.RouterGroup) {
+		router.Setup(ctx, group)
+	})
+
+	serverWg.Add(1)
+
+	// 信号监听
+	signalListen(ctx, signalHandlerForOverall)
+
+	go func() {
+		<-serverCloseSignal
+		_ = s.Shutdown() // 关闭http服务
+		g.Log().Debug(ctx, "bootstrap http successfully closed ..")
+		serverWg.Done()
+	}()
+
+	s.Run()
+	return
+}

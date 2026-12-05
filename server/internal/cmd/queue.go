@@ -7,11 +7,13 @@ package cmd
 
 import (
 	"context"
+	"kadmin/internal/bootstrap"
 	"kadmin/internal/global"
 	"kadmin/internal/library/queue"
 	_ "kadmin/internal/queues"
 	"kadmin/utility/simple"
 
+	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/os/gcmd"
 )
 
@@ -21,6 +23,11 @@ var (
 		Brief:       "消息队列",
 		Description: ``,
 		Func: func(ctx context.Context, parser *gcmd.Parser) (err error) {
+			// 未完成初始化时不允许启动消息队列，消费者依赖业务数据库
+			if bootstrap.IsBootstrapMode() {
+				return gerror.New("系统尚未完成初始化，无法启动消息队列服务")
+			}
+
 			// 服务日志处理
 			queue.Logger().SetHandlers(global.LoggingServeLogHandler)
 

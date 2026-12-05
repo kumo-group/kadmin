@@ -11,6 +11,7 @@ import (
 	"kadmin/internal/consts"
 	"kadmin/internal/library/cache"
 	"kadmin/internal/library/queue"
+	"kadmin/internal/bootstrap"
 	"kadmin/internal/model/entity"
 	"kadmin/internal/service"
 	"kadmin/utility/charset"
@@ -32,7 +33,15 @@ import (
 	"github.com/gogf/gf/v2/util/gmode"
 )
 
+// Init 保留原有启动流程：基础初始化 + 业务初始化
+// 已初始化（Normal 模式）时由 main 调用，兼容原有行为
 func Init(ctx context.Context) {
+	InitBase(ctx)
+	InitBusiness(ctx)
+}
+
+// InitBase 基础启动，不依赖业务数据库，Bootstrap/Normal 两种模式均需执行
+func InitBase(ctx context.Context) {
 	// 设置gf运行模式
 	SetGFMode(ctx)
 
@@ -47,9 +56,23 @@ func Init(ctx context.Context) {
 
 	fmt.Printf("欢迎使用HotGo！\r\n当前运行环境：%v, 运行根路径为：%v \r\nHotGo版本：v%v, gf版本：%v \n", runtime.GOOS, gfile.Pwd(), consts.VersionApp, gf.VERSION)
 
+	// 初始化Bootstrap状态，决定当前进程运行模式
+	bootstrap.Init(ctx)
+
 	// 初始化链路追踪
 	InitTrace(ctx)
 
+	// 设置缓存适配器
+	// 未完成初始化时业务数据库可能尚未配置，跳过以避免数据库配置解析异常
+	if bootstrap.IsBootstrapMode() {
+		g.Log().Debug(ctx, "bootstrap mode: skip cache adapter.")
+	} else {
+		cache.SetAdapter(ctx)
+	}
+}
+
+// InitBusiness 业务启动，仅 Normal 模式执行，依赖业务数据库
+func InitBusiness(ctx context.Context) {
 	// 设置缓存适配器
 	cache.SetAdapter(ctx)
 
@@ -80,6 +103,11 @@ func IsServeLogWrite(ctx context.Context) bool {
 // 需要将异常日志保存到服务日志时可以通过SetHandlers设置此方法
 func LoggingServeLogHandler(ctx context.Context, in *glog.HandlerInput) {
 	in.Next(ctx)
+
+	// Bootstrap 模式下业务数据库不可用，服务日志写库/推队列会造成递归错误，直接跳过
+	if bootstrap.IsBootstrapMode() {
+		return
+	}
 
 	if IsServeLogWrite(ctx) {
 		return
