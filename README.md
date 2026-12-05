@@ -1,9 +1,11 @@
-# HotGo-V2
+# Kadmin
+
+base on Hotgo-v2
 
 <div align="center">
 	<img width="140px" src="https://gmycos.facms.cn/hotgo/logo.sig.png">
     <p>
-        <h1>HotGo V2</h1>
+        <h1>Kadmin</h1>
     </p>
     <p align="center">
         <a href="https://goframe.org/pages/viewpage.action?pageId=1114119" target="_blank">
@@ -141,6 +143,8 @@
 
 - All rights reserved。
 
+
+
 ## 免责声明：
 
 - HotGo为开源学习项目，一切商业行为与HotGo无关。
@@ -149,7 +153,7 @@
 
 - 所有与使用HotGo相关的资源直接风险均由用户承担。
 
-#### 如果对您有帮助，您可以点右上角 💘Star💘支持
+- Kumo fork and using it for kumo project only.
 
 ## License
 

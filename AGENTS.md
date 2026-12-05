@@ -1,4 +1,4 @@
-# HotGo 项目开发规范
+# Kamind 项目开发规范
 
 **生成或修改任何代码前，必须完整阅读本文档。**  
 本规范是项目唯一事实来源，所有新增代码必须严格对齐现有模块风格，不得自创新的代码模式。
@@ -9,7 +9,7 @@
 
 | 层 | 技术                                                             |
 |----|----------------------------------------------------------------|
-| 后端语言 | Go，module 名 `hotgo`                                            |
+| 后端语言 | Go，module 名 `kadmin`                                            |
 | 后端框架 | GoFrame v2（gdb、ghttp、gcron、gerror、gctx、gerror、gjson、gvar） |
 | 前端框架 | Vue 3 + Vite + TypeScript                                      |
 | UI 组件库 | **Naive UI**（优先使用，未经允许不得引入其他 UI 库）                             |
@@ -135,7 +135,7 @@ func (c *cXxxModule) List(ctx context.Context, req *xxxmodule.ListReq) (res *xxx
 ```go
 package genrouter
 
-import "hotgo/internal/controller/admin/sys"
+import "kadmin/internal/controller/admin/sys"
 
 func init() {
     LoginRequiredRouter = append(LoginRequiredRouter, sys.XxxModule) // XXX模块
@@ -243,7 +243,7 @@ const dict = useDictStore();
 
 ### 插件目录结构
 
-每个插件拥有完整的独立微架构，与主模块结构镜像，但 **包路径前缀为 `hotgo/addons/<addonName>/`**：
+每个插件拥有完整的独立微架构，与主模块结构镜像，但 **包路径前缀为 `kadmin/addons/<addonName>/`**：
 
 ```
 server/addons/<addonName>/
@@ -295,13 +295,13 @@ package <addonName>
 import (
     "context"
     "github.com/gogf/gf/v2/net/ghttp"
-    _ "hotgo/addons/<addonName>/crons"
-    "hotgo/addons/<addonName>/global"
-    _ "hotgo/addons/<addonName>/logic"
-    _ "hotgo/addons/<addonName>/queues"
-    "hotgo/addons/<addonName>/router"
-    "hotgo/internal/library/addons"
-    "hotgo/internal/service"
+    _ "kadmin/addons/<addonName>/crons"
+    "kadmin/addons/<addonName>/global"
+    _ "kadmin/addons/<addonName>/logic"
+    _ "kadmin/addons/<addonName>/queues"
+    "kadmin/addons/<addonName>/router"
+    "kadmin/internal/library/addons"
+    "kadmin/internal/service"
     "sync"
 )
 
@@ -384,7 +384,7 @@ func init() {
 // 插件 model/input/sysin/config.go
 package sysin
 
-import "hotgo/internal/model/input/sysin"
+import "kadmin/internal/model/input/sysin"
 
 type UpdateConfigInp struct {
     sysin.UpdateAddonsConfigInp
@@ -393,7 +393,7 @@ type UpdateConfigInp struct {
 
 ```go
 // 插件 logic 中调用主模块服务
-import isc "hotgo/internal/service"
+import isc "kadmin/internal/service"
 
 func (s *sSysConfig) UpdateConfigByGroup(ctx context.Context, in sysin.UpdateConfigInp) error {
     in.UpdateAddonsConfigInp.AddonName = global.GetSkeleton().Name
@@ -419,7 +419,7 @@ contexts.GetAddonName(ctx)
 ```go
 package modules
 
-import _ "hotgo/addons/<addonName>"
+import _ "kadmin/addons/<addonName>"
 ```
 
 ### 新增插件检查清单
@@ -661,7 +661,7 @@ return gerror.Newf("订单 %d 状态不合法，当前状态：%d", in.Id, order
 
 ```go
 import (
-    "hotgo/internal/library/cache"
+    "kadmin/internal/library/cache"
     "github.com/gogf/gf/v2/os/gcache"
     "time"
 )
@@ -775,7 +775,7 @@ g.Log().Panicf(ctx, "缓存未初始化，无法启动: %+v", err)
 业务查询中如需过滤数据权限（仅自己/所属部门/下级等），在 ORM 链式调用中加入 handler：
 
 ```go
-import "hotgo/internal/library/hgorm/handler"
+import "kadmin/internal/library/hgorm/handler"
 
 // 按登录用户的数据权限范围过滤（表需含 created_by 或 member_id 字段）
 dao.XxxTable.Ctx(ctx).Handler(handler.FilterAuth).Scan(&res)
@@ -796,7 +796,7 @@ func (s *sSysXxx) Model(ctx context.Context, option ...*handler.Option) *gdb.Mod
 多租户增改时自动维护租户关系，在 ORM 操作后加 `.Hook(hook.SaveTenant)`：
 
 ```go
-import "hotgo/internal/library/hgorm/hook"
+import "kadmin/internal/library/hgorm/hook"
 
 // 新增时自动写入 tenant_id/merchant_id/user_id
 dao.XxxTable.Ctx(ctx).Fields(sysin.XxxInsertFields{}).Hook(hook.SaveTenant).Data(in).Insert()
@@ -819,7 +819,7 @@ package crons
 
 import (
     "context"
-    "hotgo/internal/library/cron"
+    "kadmin/internal/library/cron"
 )
 
 func init() {
@@ -853,8 +853,8 @@ package queues
 import (
     "context"
     "encoding/json"
-    "hotgo/internal/consts"
-    "hotgo/internal/library/queue"
+    "kadmin/internal/consts"
+    "kadmin/internal/library/queue"
 )
 
 func init() {
